@@ -54,18 +54,6 @@ A sophisticated AI-powered trip planning application that leverages multiple int
                     └─────────────────┘
 ```
 
-## 🚦 Current Status
-
-**✅ Fully Functional Prototype**
-
-This project is currently running in **mock data mode**, making it perfect for:
-- **Portfolio demonstrations**
-- **Technical showcases**
-- **Development and testing**
-- **Educational purposes**
-
-All features work end-to-end with realistic mock data. To use real data, simply add your API keys to the environment configuration.
-
 ## 🛠️ Quick Start
 
 ### Prerequisites
@@ -124,8 +112,6 @@ Copy `backend/.env.example` to `backend/.env` and configure:
 ```env
 # Essential for AI features
 OPENAI_API_KEY=your_openai_api_key
-
-# Optional - for real data (works without these)
 AMADEUS_API_KEY=your_amadeus_key
 OPENWEATHER_API_KEY=your_weather_key
 STRIPE_SECRET_KEY=your_stripe_key
@@ -248,9 +234,6 @@ trip-planner-agent/
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## 🙏 Acknowledgments
 
@@ -261,9 +244,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Contact
 
-- **GitHub**: [@yourusername](https://github.com/yourusername)
-- **Email**: your.email@example.com
-- **LinkedIn**: [Your LinkedIn](https://linkedin.com/in/yourprofile)
+- **GitHub**:https://github.com/shivam060404
+- **Email**: shivamkumar060404@gmail.com
+- **LinkedIn**:https://linkedin.com/shivam-kumar-8962b72b8
 
 ---
 
